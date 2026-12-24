@@ -109,6 +109,40 @@ I am a **2nd-year B.Sc. Artificial Intelligence & Machine Learning student** bas
 
 ---
 
+## DSA Progress Dashboard
+
+<p align="center">
+  <a href="https://irfanshaikh016.github.io/leetcode/" target="_blank" rel="noopener noreferrer">
+    <img src="https://raw.githubusercontent.com/Irfanshaikh016/leetcode/main/dashboard/data/dsa-summary.svg" width="100%" alt="Unified DSA Progress Dashboard Preview" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FIrfanshaikh016%2Fleetcode%2Fmain%2Fdashboard%2Fdata%2Fdsa-data.json&query=%24.summary.total_platform_solved&label=Total%20Solved&color=22C55E&style=for-the-badge" alt="Total Platform Problems Solved" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FIrfanshaikh016%2Fleetcode%2Fmain%2Fdashboard%2Fdata%2Fdsa-data.json&query=%24.summary.total_unique_concepts&label=Unique%20Concepts&color=10B981&style=for-the-badge" alt="Unique Problem Concepts" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FIrfanshaikh016%2Fleetcode%2Fmain%2Fdashboard%2Fdata%2Fdsa-data.json&query=%24.summary.leetcode_solved&label=LeetCode&color=F59E0B&style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Solved" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FIrfanshaikh016%2Fleetcode%2Fmain%2Fdashboard%2Fdata%2Fdsa-data.json&query=%24.summary.gfg_solved&label=GeeksforGeeks&color=2F8D46&style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks Solved" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FIrfanshaikh016%2Fleetcode%2Fmain%2Fdashboard%2Fdata%2Fdsa-data.json&query=%24.difficulty_distribution%5B0%5D.solved&label=Easy&color=22C55E&style=flat-square" alt="Easy Solved" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FIrfanshaikh016%2Fleetcode%2Fmain%2Fdashboard%2Fdata%2Fdsa-data.json&query=%24.difficulty_distribution%5B1%5D.solved&label=Medium&color=F59E0B&style=flat-square" alt="Medium Solved" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FIrfanshaikh016%2Fleetcode%2Fmain%2Fdashboard%2Fdata%2Fdsa-data.json&query=%24.difficulty_distribution%5B2%5D.solved&label=Hard&color=EF4444&style=flat-square" alt="Hard Solved" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FIrfanshaikh016%2Fleetcode%2Fmain%2Fdashboard%2Fdata%2Fdsa-data.json&query=%24.difficulty_distribution%5B3%5D.solved&label=Difficulty%20Unknown&color=737373&style=flat-square" alt="Unknown Difficulty" />
+</p>
+
+<p align="center">
+  <a href="https://irfanshaikh016.github.io/leetcode/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Open%20Interactive%20DSA%20Dashboard-0D0D0D?style=for-the-badge&logo=githubpages&logoColor=22C55E" alt="Open Interactive DSA Dashboard" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Irfanshaikh016/leetcode" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/View%20DSA%20Repository-171717?style=for-the-badge&logo=github&logoColor=white" alt="View DSA Repository" />
+  </a>
+</p>
+
+---
+
 
 
 ## 🚀 Featured Projects
