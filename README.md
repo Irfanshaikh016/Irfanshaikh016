@@ -24,7 +24,7 @@ I am a **2nd-year B.Sc. Artificial Intelligence & Machine Learning student** bas
 ---
 
 ## DSA Progress Dashboard
-## Repo:-https://github.com/Irfanshaikh016/leetcode
+-Repo:-https://github.com/Irfanshaikh016/leetcode
 
 <p align="center">
   <a href="https://irfanshaikh016.github.io/leetcode/" target="_blank" rel="noopener noreferrer">
